@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Syam Machdita | Full Stack Engineer Portfolio
 
-## Getting Started
+A premium, dark-themed responsive portfolio website built with **Next.js**, **Tailwind CSS**, and **TypeScript**. This project showcases a high-impact design with integrated professional experiences, featured projects, and seamless social connectivity.
 
-First, run the development server:
+## 🚀 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **High-Impact Hero**: Dynamic circular portrait overlay with interactive branding.
+- **Detailed About Me**: Comprehensive bio and educational background featuring **Binus @Malang Campus**.
+- **Professional Timeline**: Vertical career progression showcasing internships at **PT Telkomsel** and **City Guide FM**.
+- **Featured Projects**: A grid of technical projects including **Rumah Akasha**, **Court.ly**, and **Performance Dashboards**.
+- **Social Connectivity**: Interactive, brand-aligned icons for **Instagram**, **GitHub**, and **Email**.
+- **Premium UI/UX**: Dark mode consistency, smooth animations, glassmorphism cards, and full responsiveness.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Tech Stack
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Framework**: [Next.js](https://nextjs.org/)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **Icons**: [Lucide React](https://lucide.dev/), [React Icons](https://react-icons.github.io/react-icons/)
+- **Deployment Ready**: Optimized for Vercel.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📦 Getting Started
 
-## Learn More
+### Prerequisites
 
-To learn more about Next.js, take a look at the following resources:
+- Node.js 18+
+- npm or yarn
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Installation
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/SyamMachdita/MyPortfolio.git
+   ```
 
-## Deploy on Vercel
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+3. Run the development server:
+   ```bash
+   npm run dev
+   ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📄 License
+
+This project is open-source and available under the [MIT License](LICENSE).
