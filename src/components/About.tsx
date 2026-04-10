@@ -87,12 +87,11 @@ const About = () => {
                      </h4>
                      <div className="grid grid-cols-2 gap-y-4 gap-x-8">
                         {[
-                           "React / Next.js",
+                           "TypeScript / Next.js",
                            "Laravel / PHP",
                            "Flutter / Dart",
                            "Tailwind CSS",
-                           "UI/UX Design",
-                           "TypeScript"
+                           "UI/UX Design"
                         ].map((skill) => (
                            <div key={skill} className="flex items-center group/skill cursor-default">
                               <span className="w-0 h-px bg-red-600 group-hover/skill:w-4 transition-all duration-300 mr-0 group-hover/skill:mr-3"></span>

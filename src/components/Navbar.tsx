@@ -31,7 +31,6 @@ const Navbar = () => {
       <div className="container mx-auto px-6 md:px-20 flex justify-between items-center whitespace-nowrap">
         <Link href="#home" className="text-2xl md:text-3xl font-black text-white tracking-widest flex items-center group">
           <span className="transition-transform group-hover:scale-110">MYPORTFOLIO</span>
-          <span className="text-red-600 ml-1">.</span>
         </Link>
 
         {/* Desktop Menu */}
